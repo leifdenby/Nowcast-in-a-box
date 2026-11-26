@@ -17,6 +17,8 @@ prebuilt Handler; model inference and diagnostics run inside Docker.
 ## Design
 
 - [Domain glossary: nouns and verbs](design/glossary.md)
+- [From the Hub to a local forecast map](design/hub-to-map-walkthrough.md)
+- [Containers](design/containers.md)
 
 ## Reference
 
