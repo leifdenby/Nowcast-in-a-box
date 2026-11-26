@@ -14,6 +14,10 @@ prebuilt Handler; model inference and diagnostics run inside Docker.
 - [Contributing a model](guides/model-contribution.md)
 - [GitHub contribution workflow](guides/github-setup.md)
 
+## Design
+
+- [Domain glossary: nouns and verbs](design/glossary.md)
+
 ## Reference
 
 - [Model contract and supported pairings](reference/models.md)
